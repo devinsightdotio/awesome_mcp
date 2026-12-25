@@ -32,6 +32,7 @@ A curated list of awesome MCP servers, tools, and resources for the Model Contex
 - https://github.com/ZaUtre/sfcc-mcp-server
 - https://github.com/InterviewReady/mcp-server
 - https://github.com/modelcontextprotocol/servers
+- https://github.com/shijie617/duomika-mcp — Official MCP server (Streamable HTTP + zero-dependency Node.js stdio bridge) for Duomika (300+ ad-free HTML5 games, interactive toys, simulators, micro-apps, AI Game Arena Elo & instant publishing)
 
 ### Web & Site Integration
 - https://github.com/ryoppippi/sitemcp
